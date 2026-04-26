@@ -1,0 +1,57 @@
+{
+  "skill_name": "owlcat-romance-designer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm designing a new CRPG and need to create a romanceable companion character. The setting is a post-apocalyptic wasteland. I want a character who appears tough and self-sufficient on the surface but has hidden depth. Can you help me design this character using the secret floor methodology and create a full romance route with the 1+2+1 formula?",
+      "expected_output": "A complete character profile using the secret floor methodology, including surface layer and hidden vulnerabilities. A full romance route design using the 1+2+1 formula with Route A, Route B, True Love route, and Failure route. Event chain with mandatory and optional events. Character should fit post-apocalyptic setting.",
+      "files": [],
+      "expectations": [
+        "Output includes a character profile with surface layer and secret floor",
+        "Output uses the 1+2+1 formula (1 failure, 2 main, 1 true love route)",
+        "Output includes event chain with specific event types (mandatory, optional, etc.)",
+        "Character design fits post-apocalyptic wasteland setting",
+        "Output references appropriate archetypes from the character design guide"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I need help designing a confrontation system for my RPG where the player has been romancing two characters simultaneously. One is a noble paladin who values honor and loyalty above all, and the other is a cunning rogue who is more pragmatic about relationships. How should the confrontation event play out? What are their specific reactions and what choices should the player have?",
+      "expected_output": "A detailed confrontation event design showing how two different personality types react to polyamory. Specific dialogue and reactions for the paladin (jealous/honor-bound) and rogue (pragmatic/open). Player choice structure with meaningful consequences. Technical variables needed.",
+      "files": [],
+      "expectations": [
+        "Confrontation event accounts for both characters' personalities",
+        "Paladin reacts according to honor/loyalty values",
+        "Rogue reacts according to pragmatic nature",
+        "Player has meaningful choices with real consequences",
+        "Design considers complexity and technical implementation"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I want to write a romantic scene between two characters who are both warriors. They've just survived a difficult battle together. I want the scene to be emotionally resonant but not awkward or cringeworthy. Can you help me write this using sensory details and implication techniques? The scene should show their bond deepening without being explicit.",
+      "expected_output": "A well-crafted romantic scene using sensory writing techniques. Tactile, olfactory, and atmospheric details. Strategic use of implication rather than explicit description. Authentic dialogue that fits warrior characters. Emotional resonance without awkwardness.",
+      "files": [],
+      "expectations": [
+        "Scene uses sensory details (touch, smell, atmosphere)",
+        "Writing employs implication techniques (fireplace cuts, close-ups)",
+        "Dialogue fits warrior character voices",
+        "Scene avoids explicit content while conveying intimacy",
+        "Emotional progression feels natural and earned"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I need to integrate a romance system into my CRPG's technical architecture. I have 4 romanceable companions and want to track their routes, stages, and handle a confrontation system when players romance multiple characters. Can you provide the variable structure, event trigger logic, and state machine for this?",
+      "expected_output": "Complete technical implementation guide including variable naming conventions, data structures for 4 romanceable characters, event trigger conditions and logic, state machine diagram for route progression, confrontation detection algorithm, and save game compatibility notes.",
+      "files": [],
+      "expectations": [
+        "Provides variable structure for tracking romance states",
+        "Includes event trigger logic with conditions",
+        "Shows state machine for route progression",
+        "Includes confrontation detection for multiple romances",
+        "Considers save game compatibility and versioning"
+      ]
+    }
+  ]
+}
